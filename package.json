@@ -1,0 +1,29 @@
+{
+  "name": "dsh-plugin-vocational-first-lesson",
+  "version": "1.0.10",
+  "description": "从课程信息起步，给高职老师备好第一次课的教师稿、两轮学生任务和分项评价参考。",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skill/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0"
+  },
+  "author": "初见不晚",
+  "keywords": [
+    "dsh-plugin",
+    "vocational-education",
+    "lesson-planning",
+    "高职备课",
+    "首课体验"
+  ]
+}
