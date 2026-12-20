@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "高职备课 · 首课体验",
+    "en": "Vocational teaching · First lesson"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-vocational-first-lesson",
+      "title": {
+        "en": "First vocational lesson",
+        "zh": "高职备课 · 首课体验"
+      },
+      "description": {
+        "en": "Plan one introductory class with separate teacher and learner notes.",
+        "zh": "输入课程条件后，备第一堂课的开场、活动、分轮练习与教师评分参考。"
+      },
+      "versions": [
+        {
+          "engines": {
+            "dsh": ">=0.3.0-rc.3 <0.4.0"
+          },
+          "version": "1.0.10",
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Duan0203/dsh-plugin-vocational-first-lesson",
+            "commit": "44057d5c6072a780052bfe38df42f7237f6940cd"
+          },
+          "publishTimestamp": 1797782081
+        }
+      ],
+      "author": "初见不晚",
+      "metadata": {
+        "keywords": [
+          "高职",
+          "首课",
+          "备课",
+          "职业教育",
+          "教学",
+          "教案",
+          "实训"
+        ]
+      },
+      "icon": "skill/assets/icon.png"
+    }
+  ]
+}
